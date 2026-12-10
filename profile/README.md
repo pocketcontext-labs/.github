@@ -13,6 +13,7 @@
   <a href="https://www.pocketcontext.com/atlas/"><img alt="Atlas" src="https://img.shields.io/badge/Atlas-knowledge%20base-c8f169?style=for-the-badge&labelColor=0a1410"></a>
   <a href="https://www.pocketcontext.com/forms/"><img alt="Forms" src="https://img.shields.io/badge/Forms-conversational%20forms-c8f169?style=for-the-badge&labelColor=0a1410"></a>
   <a href="https://www.pocketcontext.com/links/"><img alt="Links" src="https://img.shields.io/badge/Links-short%20links-c8f169?style=for-the-badge&labelColor=0a1410"></a>
+  <a href="https://www.pocketcontext.com/sites/"><img alt="Sites" src="https://img.shields.io/badge/Sites-static%20sites-c8f169?style=for-the-badge&labelColor=0a1410"></a>
 </p>
 
 <p align="center">
@@ -21,12 +22,13 @@
   <a href="https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/latest"><img alt="Atlas latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-atlas?label=Atlas&color=c8f169&labelColor=0a1410"></a>
   <a href="https://github.com/pocketcontext-labs/pocketcontext-forms/releases/latest"><img alt="Forms latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-forms?label=Forms&color=c8f169&labelColor=0a1410"></a>
   <a href="https://github.com/pocketcontext-labs/pocketcontext-links/releases/latest"><img alt="Links latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-links?label=Links&color=c8f169&labelColor=0a1410"></a>
+  <a href="https://github.com/pocketcontext-labs/pocketcontext-sites/releases/latest"><img alt="Sites latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-sites?label=Sites&color=c8f169&labelColor=0a1410"></a>
   <a href="https://github.com/pocketcontext-labs/pocketcontext-core"><img alt="Core: MIT" src="https://img.shields.io/badge/Core-MIT-c8f169?labelColor=0a1410"></a>
 </p>
 
 **Stop paying for software. Pay only for the hardware you wake.**
 
-AI made software abundant—per-seat SaaS pricing belongs to the past. **PocketContext Labs** builds the open-source **Post-SaaS** cloud: curated, MIT-licensed single-binary applications—starting with **PocketContext Crew**, **PocketContext Atlas**, **PocketContext Forms**, and **PocketContext Links**—running inside isolated European Firecracker microVMs on **[PocketContext Drop](https://www.pocketcontext.com/drop/)** with strictly pay-as-you-go prepaid credits, optional custom domains, and continuous AWS S3 Stockholm replication.
+AI made software abundant—per-seat SaaS pricing belongs to the past. **PocketContext Labs** builds the open-source **Post-SaaS** cloud: curated, MIT-licensed single-binary applications—**PocketContext Crew**, **PocketContext Atlas**, **PocketContext Forms**, **PocketContext Links**, and **PocketContext Sites**—running inside isolated European Firecracker microVMs on **[PocketContext Drop](https://www.pocketcontext.com/drop/)** with strictly pay-as-you-go prepaid credits, optional custom domains, and continuous AWS S3 Stockholm replication.
 
 Every layer is open source, inspectable, and self-hostable.
 
@@ -39,6 +41,7 @@ Every layer is open source, inspectable, and self-hostable.
 | [pocketcontext-atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.28.1](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.28.1) | Immutable-source knowledge base with cited Markdown pages, read-only SQL & BM25 search (Go + React). | `MIT` |
 | [pocketcontext-forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.4.2](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.4.2) | Conversational & classic forms, custom themes, auto-resizing iframe embeds, filtered responses & remote MCP OAuth 2.1 (Go + React). | `MIT` |
 | [pocketcontext-links](https://github.com/pocketcontext-labs/pocketcontext-links) | [0.3.2](https://github.com/pocketcontext-labs/pocketcontext-links/releases/tag/v0.3.2) | Custom-domain short links, QR codes, UTM templates, password protection, targeting, OG cards & privacy-first click analytics (Go + React). | `MIT` |
+| [pocketcontext-sites](https://github.com/pocketcontext-labs/pocketcontext-sites) | [0.1.0](https://github.com/pocketcontext-labs/pocketcontext-sites/releases/tag/v0.1.0) | Custom-domain static websites, immutable releases, 1-click rollbacks, first-party SQLite analytics, built-in contact forms, media library & remote MCP OAuth 2.1 (Go + React). | `MIT` |
 | [pocketcontext-core](https://github.com/pocketcontext-labs/pocketcontext-core) | [0.4.3](https://github.com/pocketcontext-labs/pocketcontext-core/tree/v0.4.3) | Shared Go library: sync-safe SQLite (`VACUUM INTO`), auth, default-deny public HTTPS allowlist, remote MCP OAuth & private tunnel (zero JS VM). | `MIT` |
 | [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.6.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.6.0) | Starter repository & agent prompt for deriving new PocketContext single-binary apps. | `MIT` |
 | [pocketcontext-flow](https://github.com/pocketcontext-labs/pocketcontext-flow) | Open Source | Workflow-as-a-Binary SDK & n8n replacement (open source locally; single-tenant Drop Enterprise via professional services). | `MIT` |
@@ -59,6 +62,7 @@ Read the [Post-SaaS & Pricing guide](https://www.pocketcontext.com/post-saas/), 
 - **[PocketContext Atlas (0.28.1)](https://www.pocketcontext.com/atlas/):** Your knowledge base, with receipts. Immutable original files, structured Markdown pages citing exact source passages, read-only SQL & BM25 search, mobile reader, and remote MCP OAuth. *(The earlier `pocketcontext` repository is archived at 0.24.x; see the [upgrade runbook](https://github.com/pocketcontext-labs/pocketcontext-atlas/blob/v0.28.1/docs/upgrades.md).)*
 - **[PocketContext Forms (0.4.2)](https://www.pocketcontext.com/forms/):** Conversational and classic forms with 11 screen types, 9 strict-CSP themes plus custom colors, auto-resizing iframe embeds, isolated `/f/{slug}` public runner, cross-form analytics, CSV export, optional custom domains, and remote MCP OAuth 2.1.
 - **[PocketContext Links (0.3.2)](https://www.pocketcontext.com/links/):** Custom-domain short links with dedicated redirect-only domain isolation, QR codes, UTM templates, password protection, expiration, geo/device targeting, custom OG cards, real-time privacy-first click analytics, read-only SQL, and remote MCP OAuth 2.1.
+- **[PocketContext Sites (0.1.0)](https://www.pocketcontext.com/sites/):** All-in-one custom-domain static websites with immutable releases, 1-click rollbacks, clean-room first-party cookie-free SQLite analytics, built-in contact form endpoints, drag-and-drop media library, strict public/Studio origin isolation, read-only SQL, and remote MCP OAuth 2.1. *(Read the [launch announcement](https://www.pocketcontext.com/blog/pocketcontext-sites/).)*
 - **[PocketContext Custom Apps](https://www.pocketcontext.com/custom-apps/):** Need a bespoke app built on PocketContext Core or want an open-source app you love repackaged into Drop with S3 backups and federated sign-in? Tell us what you need.
 
 ## PocketContext Flow (Drop Enterprise · Replace n8n)
