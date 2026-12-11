@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.pocketcontext.com/"><img alt="Website" src="https://img.shields.io/badge/Website-pocketcontext.com-c8f169?style=for-the-badge&labelColor=0a1410"></a>
-  <a href="https://drop.pocketcontext.com/"><img alt="Drop" src="https://img.shields.io/badge/Drop-launch%20apps-c8f169?style=for-the-badge&labelColor=0a1410"></a>
+  <a href="https://drop.pocketcontext.com/#/catalog"><img alt="Drop" src="https://img.shields.io/badge/Drop-launch%20apps-c8f169?style=for-the-badge&labelColor=0a1410"></a>
   <a href="https://www.pocketcontext.com/crew/"><img alt="Crew" src="https://img.shields.io/badge/Crew-AI%20team%20board-c8f169?style=for-the-badge&labelColor=0a1410"></a>
   <a href="https://www.pocketcontext.com/atlas/"><img alt="Atlas" src="https://img.shields.io/badge/Atlas-knowledge%20base-c8f169?style=for-the-badge&labelColor=0a1410"></a>
   <a href="https://www.pocketcontext.com/forms/"><img alt="Forms" src="https://img.shields.io/badge/Forms-conversational%20forms-c8f169?style=for-the-badge&labelColor=0a1410"></a>
@@ -36,7 +36,7 @@ Every layer is open source, inspectable, and self-hostable.
 
 | Repository | Release | Role in the Stack | License |
 | --- | --- | --- | --- |
-| [pocketcontext-drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.38.1](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.38.1) | Control plane, host node agent, pay-as-you-go microcredit ledger, Cloudflare for SaaS custom domains, manifest probe, DNS sync & portable backups (native Go). | `MIT` |
+| [pocketcontext-drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.39.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.39.0) | Control plane, host node agent, pay-as-you-go microcredit ledger, Cloudflare for SaaS custom domains, manifest probe, DNS sync & portable backups (native Go). | `MIT` |
 | [pocketcontext-crew](https://github.com/pocketcontext-labs/pocketcontext-crew) | [0.49.2](https://github.com/pocketcontext-labs/pocketcontext-crew/releases/tag/v0.49.2) | Single-owner notes, task board, and human-in-the-loop approval app for AI agents (Go + React). | `MIT` |
 | [pocketcontext-atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.28.1](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.28.1) | Immutable-source knowledge base with cited Markdown pages, read-only SQL & BM25 search (Go + React). | `MIT` |
 | [pocketcontext-forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.4.2](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.4.2) | Conversational & classic forms, custom themes, auto-resizing iframe embeds, filtered responses & remote MCP OAuth 2.1 (Go + React). | `MIT` |
