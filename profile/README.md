@@ -79,4 +79,4 @@ Because running employee-authored binaries carries arbitrary-code risk, Flow **n
 
 ---
 
-[Website](https://www.pocketcontext.com/) · [Drop Console](https://drop.pocketcontext.com/) · [Blog](https://www.pocketcontext.com/blog/) · [Developers](https://www.pocketcontext.com/developers/) · [llms.txt](https://www.pocketcontext.com/llms.txt) · [Business](https://business.pocketcontext.com/) · [LinkedIn](https://www.linkedin.com/company/pocketcontext) · [support@pocketcontext.com](mailto:support@pocketcontext.com)
+[Website](https://www.pocketcontext.com/) · [Drop Console](https://drop.pocketcontext.com/) · [Blog](https://www.pocketcontext.com/blog/) · [Developers](https://www.pocketcontext.com/developers/) · [llms.txt](https://www.pocketcontext.com/llms.txt) · [LinkedIn](https://www.linkedin.com/company/pocketcontext) · [support@pocketcontext.com](mailto:support@pocketcontext.com)
