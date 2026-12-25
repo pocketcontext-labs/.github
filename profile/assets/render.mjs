@@ -19,12 +19,13 @@ const here = dirname(fileURLToPath(import.meta.url));
 const cwd = process.cwd();
 const { chromium } = createRequire(join(cwd, 'package.json'))('@playwright/test');
 const fonts = resolve(cwd, 'public/fonts');
-const face = (family, file, weight) =>
-  `@font-face{font-family:${family};font-weight:${weight};src:url(data:font/woff2;base64,${readFileSync(join(fonts, file)).toString('base64')}) format('woff2')}`;
+const face = (family, file, weight, style = 'normal') =>
+  `@font-face{font-family:'${family}';font-weight:${weight};font-style:${style};src:url(data:font/woff2;base64,${readFileSync(join(fonts, file)).toString('base64')}) format('woff2')}`;
 const fontCss = [
   face('Plex', 'ibm-plex-sans-400-latin.woff2', 400),
   face('Plex', 'ibm-plex-sans-700-latin.woff2', 700),
   face('Mono', 'ibm-plex-mono-400-latin.woff2', 400),
+  face('Instrument Serif', 'instrument-serif-400-italic.woff2', 400, 'italic'),
 ].join('\n');
 
 const browser = await chromium.launch();
